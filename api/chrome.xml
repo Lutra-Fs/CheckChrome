@@ -1,41 +1,41 @@
 <?xml version="1.0"?>
 <chromechecker>
-  <time>2026-12-09 01:00:49</time>
+  <time>2026-12-10 03:16:36</time>
   <stable32>
-    <version>158.0.8127.108</version>
+    <version>159.0.8154.59</version>
     <download>
-      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/hhrhvnmgrvjxlyu4w3gwqsjdga_158.0.8127.108/158.0.8127.108_chrome_installer_uncompressed.exe</url>
-      <url>https://dl.google.com/release2/chrome/hhrhvnmgrvjxlyu4w3gwqsjdga_158.0.8127.108/158.0.8127.108_chrome_installer_uncompressed.exe</url>
+      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/amw3llaqrpzolwj2ohfx5oglly_159.0.8154.59/159.0.8154.59_chrome_installer_uncompressed.exe</url>
+      <url>https://dl.google.com/release2/chrome/amw3llaqrpzolwj2ohfx5oglly_159.0.8154.59/159.0.8154.59_chrome_installer_uncompressed.exe</url>
     </download>
-    <sha256>2372aea2544d526f1830aa9a40f22f04c76f30979e8ba8ec5cbf78abacf05024</sha256>
-    <size>462534056</size>
+    <sha256>7fa9f53d09e75f5a8385767851bd314c63e540ff44c1db8698788011931a28db</sha256>
+    <size>443451816</size>
   </stable32>
   <stable64>
-    <version>158.0.8127.108</version>
+    <version>159.0.8154.59</version>
     <download>
-      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/ix64egnrqwfhwh52e73wysmu5i_158.0.8127.108/158.0.8127.108_chrome_installer_uncompressed.exe</url>
-      <url>https://dl.google.com/release2/chrome/ix64egnrqwfhwh52e73wysmu5i_158.0.8127.108/158.0.8127.108_chrome_installer_uncompressed.exe</url>
+      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/adxbapj2uufys6l6umeblsgbn3fq_159.0.8154.59/159.0.8154.59_chrome_installer_uncompressed.exe</url>
+      <url>https://dl.google.com/release2/chrome/adxbapj2uufys6l6umeblsgbn3fq_159.0.8154.59/159.0.8154.59_chrome_installer_uncompressed.exe</url>
     </download>
-    <sha256>40f774f330cd4a5bb80bfb503219cecb3181016920d806da180786f44f9e7dfe</sha256>
-    <size>537891240</size>
+    <sha256>af10e9d69133d9c5c2bba2a5f12303eef5103dc5e538754c501e7a026711058f</sha256>
+    <size>543097256</size>
   </stable64>
   <beta32>
-    <version>160.0.8195.7</version>
+    <version>160.0.8195.19</version>
     <download>
-      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/adausajdw5zvqsbjg43ejcu7vhqq_160.0.8195.7/160.0.8195.7_chrome_installer_uncompressed.exe</url>
-      <url>https://dl.google.com/release2/chrome/adausajdw5zvqsbjg43ejcu7vhqq_160.0.8195.7/160.0.8195.7_chrome_installer_uncompressed.exe</url>
+      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/acd3ftyelmx3l3b7yoi5c3nighxq_160.0.8195.19/160.0.8195.19_chrome_installer_uncompressed.exe</url>
+      <url>https://dl.google.com/release2/chrome/acd3ftyelmx3l3b7yoi5c3nighxq_160.0.8195.19/160.0.8195.19_chrome_installer_uncompressed.exe</url>
     </download>
-    <sha256>f54ef5b5f3ad3ef59274827b7eede9da737c87ad299d94acd9ef74c8ebfcdac8</sha256>
-    <size>639782312</size>
+    <sha256>e93b966cabfc9a85658b3e4630314517ae4efa435978c3c141744a5ca0dd13b7</sha256>
+    <size>646082472</size>
   </beta32>
   <beta64>
-    <version>160.0.8195.7</version>
+    <version>160.0.8195.19</version>
     <download>
-      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/htrwogh56phvm7h6hgwfts7zxm_160.0.8195.7/160.0.8195.7_chrome_installer_uncompressed.exe</url>
-      <url>https://dl.google.com/release2/chrome/htrwogh56phvm7h6hgwfts7zxm_160.0.8195.7/160.0.8195.7_chrome_installer_uncompressed.exe</url>
+      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/d4wx7zgldfzqlp2zgsqlj5224m_160.0.8195.19/160.0.8195.19_chrome_installer_uncompressed.exe</url>
+      <url>https://dl.google.com/release2/chrome/d4wx7zgldfzqlp2zgsqlj5224m_160.0.8195.19/160.0.8195.19_chrome_installer_uncompressed.exe</url>
     </download>
-    <sha256>568109f3583f24afa72e19492bc278a98b33664843df2433a22ba267a141a0af</sha256>
-    <size>770753448</size>
+    <sha256>280ebaaa1b4b73d92ddf6cd4020c694fcbcbb4b0674c44293cb1495f53649a1b</sha256>
+    <size>782144936</size>
   </beta64>
   <dev32>
     <version>161.0.8198.0</version>
@@ -56,21 +56,21 @@
     <size>771965352</size>
   </dev64>
   <canary32>
-    <version>161.0.8208.0</version>
+    <version>161.0.8210.0</version>
     <download>
-      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/gr2epvfx6ml6uvlr73t57rkf5m_161.0.8208.0/161.0.8208.0_chrome_installer_uncompressed.exe</url>
-      <url>https://dl.google.com/release2/chrome/gr2epvfx6ml6uvlr73t57rkf5m_161.0.8208.0/161.0.8208.0_chrome_installer_uncompressed.exe</url>
+      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/adfccyybdhzjqt5ls45ahjvmsoya_161.0.8210.0/161.0.8210.0_chrome_installer_uncompressed.exe</url>
+      <url>https://dl.google.com/release2/chrome/adfccyybdhzjqt5ls45ahjvmsoya_161.0.8210.0/161.0.8210.0_chrome_installer_uncompressed.exe</url>
     </download>
-    <sha256>f9b6f66724495f8c7351b623d6829eae7eeafadf22617758e1471b6cbcbcc0ad</sha256>
-    <size>653004200</size>
+    <sha256>5cf7f66f9cb3bd6dd5a8f00ca2386108961fad02fcbde6c11b1bb1620b300fcd</sha256>
+    <size>654278056</size>
   </canary32>
   <canary64>
-    <version>161.0.8208.0</version>
+    <version>161.0.8211.0</version>
     <download>
-      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/metf3vnwam6d6i4kc73evoeh4i_161.0.8208.0/161.0.8208.0_chrome_installer_uncompressed.exe</url>
-      <url>https://dl.google.com/release2/chrome/metf3vnwam6d6i4kc73evoeh4i_161.0.8208.0/161.0.8208.0_chrome_installer_uncompressed.exe</url>
+      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/dcsck757523rpsj4qb3h6yznpu_161.0.8211.0/161.0.8211.0_chrome_installer_uncompressed.exe</url>
+      <url>https://dl.google.com/release2/chrome/dcsck757523rpsj4qb3h6yznpu_161.0.8211.0/161.0.8211.0_chrome_installer_uncompressed.exe</url>
     </download>
-    <sha256>5340f7a2f27a861b54438f6c22762b5c34d53fe8beeb5d047412b9caac3f4faa</sha256>
-    <size>786076072</size>
+    <sha256>2bb1c3f66f78586adf319bacebd5a69b904a0a0e06803c47ceb0a67b7eee52b0</sha256>
+    <size>786827688</size>
   </canary64>
 </chromechecker>
