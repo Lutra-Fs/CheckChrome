@@ -1,23 +1,23 @@
 <?xml version="1.0"?>
 <chromechecker>
-  <time>2026-12-17 19:51:07</time>
+  <time>2026-12-18 19:31:39</time>
   <stable32>
-    <version>159.0.8154.108</version>
+    <version>159.0.8154.113</version>
     <download>
-      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/begxtrkwbbl6vsy6wrbjogz7sm_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe</url>
-      <url>https://dl.google.com/release2/chrome/begxtrkwbbl6vsy6wrbjogz7sm_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe</url>
+      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/acthc42zhiquf2n5l475c7ptb4qa_159.0.8154.113/159.0.8154.113_chrome_installer_uncompressed.exe</url>
+      <url>https://dl.google.com/release2/chrome/acthc42zhiquf2n5l475c7ptb4qa_159.0.8154.113/159.0.8154.113_chrome_installer_uncompressed.exe</url>
     </download>
-    <sha256>1d67f515c333b84aedbd3c92971af6bc4841f2d0bc7302bcc6bf775c7880b85e</sha256>
-    <size>444143016</size>
+    <sha256>32d1b88b206344a779ed6f92032ed16ac9280516eca733bbc22467513c2531f7</sha256>
+    <size>443933096</size>
   </stable32>
   <stable64>
-    <version>159.0.8154.108</version>
+    <version>159.0.8154.113</version>
     <download>
-      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/la4lhznkcwaq2yxveqpoogwlhq_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe</url>
-      <url>https://dl.google.com/release2/chrome/la4lhznkcwaq2yxveqpoogwlhq_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe</url>
+      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/heozedttcijaqlsmbnaqw5ksja_159.0.8154.113/159.0.8154.113_chrome_installer_uncompressed.exe</url>
+      <url>https://dl.google.com/release2/chrome/heozedttcijaqlsmbnaqw5ksja_159.0.8154.113/159.0.8154.113_chrome_installer_uncompressed.exe</url>
     </download>
-    <sha256>a011ce4370212db14f148a265ee1ac769f0cc5a528926218421a5b346f62cf76</sha256>
-    <size>543071656</size>
+    <sha256>4e16a0e8bc94b24c0218ddc69caf5cb1c053026f4d4249a242e65dc3e965137c</sha256>
+    <size>543382440</size>
   </stable64>
   <beta32>
     <version>161.0.8219.4</version>
@@ -56,21 +56,21 @@
     <size>786496424</size>
   </dev64>
   <canary32>
-    <version>162.0.8221.0</version>
+    <version>162.0.8224.0</version>
     <download>
-      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/acsfr3rm3znmdn2yyw7culfmqpra_162.0.8221.0/162.0.8221.0_chrome_installer_uncompressed.exe</url>
-      <url>https://dl.google.com/release2/chrome/acsfr3rm3znmdn2yyw7culfmqpra_162.0.8221.0/162.0.8221.0_chrome_installer_uncompressed.exe</url>
+      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/pnilzkakyxtmvrq756kskcrphq_162.0.8224.0/162.0.8224.0_chrome_installer_uncompressed.exe</url>
+      <url>https://dl.google.com/release2/chrome/pnilzkakyxtmvrq756kskcrphq_162.0.8224.0/162.0.8224.0_chrome_installer_uncompressed.exe</url>
     </download>
-    <sha256>b8f839222663ba6bbdb74c2ea3dfd2075305b1bbe94012035022b2d05e6383fa</sha256>
-    <size>446226344</size>
+    <sha256>7e35f890382d3905d7d33e90fd4e52f2aa82c482b973ffafb0836795c48aa166</sha256>
+    <size>447786920</size>
   </canary32>
   <canary64>
-    <version>162.0.8221.0</version>
+    <version>162.0.8224.0</version>
     <download>
-      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/adghqedjlkxs2r672bbbk7tthpgq_162.0.8221.0/162.0.8221.0_chrome_installer_uncompressed.exe</url>
-      <url>https://dl.google.com/release2/chrome/adghqedjlkxs2r672bbbk7tthpgq_162.0.8221.0/162.0.8221.0_chrome_installer_uncompressed.exe</url>
+      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/mv2tpwu4jn3akv7edtolnu7nym_162.0.8224.0/162.0.8224.0_chrome_installer_uncompressed.exe</url>
+      <url>https://dl.google.com/release2/chrome/mv2tpwu4jn3akv7edtolnu7nym_162.0.8224.0/162.0.8224.0_chrome_installer_uncompressed.exe</url>
     </download>
-    <sha256>b47eb1b1072430ec9c9610cc93be8ea81c644590c5d8dd7e67d87ebb7562eb42</sha256>
-    <size>781412776</size>
+    <sha256>508156b97cd51f14800a9c7e1f6f4c147695c67b3341d85f032fb3da2824e0d0</sha256>
+    <size>782863272</size>
   </canary64>
 </chromechecker>
