@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <chromechecker>
-  <time>2026-12-20 19:01:04</time>
+  <time>2026-12-21 21:25:55</time>
   <stable32>
     <version>159.0.8154.113</version>
     <download>
@@ -56,21 +56,21 @@
     <size>781348776</size>
   </dev64>
   <canary32>
-    <version>162.0.8228.0</version>
+    <version>162.0.8230.0</version>
     <download>
-      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/adnmsq2ds65ovvpztsml6ph6ofbq_162.0.8228.0/162.0.8228.0_chrome_installer_uncompressed.exe</url>
-      <url>https://dl.google.com/release2/chrome/adnmsq2ds65ovvpztsml6ph6ofbq_162.0.8228.0/162.0.8228.0_chrome_installer_uncompressed.exe</url>
+      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/adbnbneanmfn5nkxmjut5rwgwt2a_162.0.8230.0/162.0.8230.0_chrome_installer_uncompressed.exe</url>
+      <url>https://dl.google.com/release2/chrome/adbnbneanmfn5nkxmjut5rwgwt2a_162.0.8230.0/162.0.8230.0_chrome_installer_uncompressed.exe</url>
     </download>
-    <sha256>5e164df27c8872599bdd33f2624e27cb8f3a732dcb1b4c4ea315b868ed55d183</sha256>
-    <size>447287208</size>
+    <sha256>6a60e516cb1428ad02161ced3d5a061c8309e930fe9e0a1071d79257e2183b7b</sha256>
+    <size>448383400</size>
   </canary32>
   <canary64>
-    <version>162.0.8228.0</version>
+    <version>162.0.8230.1</version>
     <download>
-      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/adh4iugg4thjjb2jwx3befphuxba_162.0.8228.0/162.0.8228.0_chrome_installer_uncompressed.exe</url>
-      <url>https://dl.google.com/release2/chrome/adh4iugg4thjjb2jwx3befphuxba_162.0.8228.0/162.0.8228.0_chrome_installer_uncompressed.exe</url>
+      <url>https://edgedl.me.gvt1.com/edgedl/release2/chrome/ad7zv673ks4lvn3edeknfuma6e7a_162.0.8230.1/162.0.8230.1_chrome_installer_uncompressed.exe</url>
+      <url>https://dl.google.com/release2/chrome/ad7zv673ks4lvn3edeknfuma6e7a_162.0.8230.1/162.0.8230.1_chrome_installer_uncompressed.exe</url>
     </download>
-    <sha256>73c81c34549aeaf4a4d0e1d21da2753970effdede69f284b077e88df9781e331</sha256>
-    <size>784995240</size>
+    <sha256>5635426d2d56753be4b8810047508631ee1301b32342b2e9bebc4e095c1463a5</sha256>
+    <size>1183834536</size>
   </canary64>
 </chromechecker>
